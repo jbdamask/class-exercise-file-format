@@ -32,7 +32,7 @@ Read the spec for the exact rules; headings, field names, and ordering are not o
 Reference this repo in your skill's instructions, e.g.:
 
 > Class exercise files follow the format defined at
-> https://github.com/jbdamask/class-exercise-file-format/blob/main/exercise-file-format.md
+> https://github.com/amroja-biz/class-exercise-file-format/blob/main/exercise-file-format.md
 
 Known consumers:
 
