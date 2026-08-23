@@ -8,17 +8,21 @@ redefining the format, so files written by one skill can be read by another.
 ## What's here
 
 - [`exercise-file-format.md`](exercise-file-format.md) — the full specification: front
-  matter, the `# Setup and Configuration` section, exercise and step headings, step
+  matter, the `# Setup and Configuration` section, section/exercise/step headings, step
   metadata lines, `<prompt>` blocks, and a complete worked example.
 
 ## The format in brief
 
-A class lives in a single Markdown file named `<class-name>-exercises.md`:
+A class lives in a single Markdown file named `<class-name>-exercises.md`, organized as a
+three-level hierarchy: a class has many sections, a section has many exercises, and an
+exercise has many steps.
 
 - YAML front matter with `class_name`, `class_author`, `created_date`, `description`
 - `# Setup and Configuration` — required skills, connectors, and other prerequisites
-- `# Exercise <N>: <Name>` — each followed by a short description paragraph
-- `## Step <N>: <Name>` — each with `**Purpose:**` and `**Observations:**` lines, then
+- `# Section <N>: <Name>` — each followed by a short description paragraph
+- `## Exercise <N>: <Name>` — each followed by a short description paragraph; numbering
+  restarts within each section
+- `### Step <N>: <Name>` — each with `**Purpose:**` and `**Observations:**` lines, then
   instructional text and the literal text the student submits, wrapped in `<prompt>` tags
 
 Read the spec for the exact rules; headings, field names, and ordering are not optional.
